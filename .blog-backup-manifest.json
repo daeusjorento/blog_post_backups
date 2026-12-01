@@ -124,7 +124,7 @@
     },
     "game-theory-patterns-at-work": {
       "file": "20260118_game_theory_patterns_at_work.txt",
-      "modified": "2026-06-08T21:01:11",
+      "modified": "2026-12-01T00:06:28",
       "plain_text_sha256": "76055386fa8f0b5aed0d58b7fee368c582be0679e239be4b574a176da5fb3a80",
       "source": "https://daeus.blog/2026/01/18/game-theory-patterns-at-work/",
       "title": "Game Theory Patterns at Work"
@@ -142,6 +142,13 @@
       "plain_text_sha256": "93472f2c0da90cdcabd0a0e255bc5a03532b1cd953aea887031973fe82a6b255",
       "source": "https://daeus.blog/2026/06/08/how-organizations-drift-into-politics/",
       "title": "How Organizations Drift Into Politics"
+    },
+    "identifying-the-game-at-work": {
+      "file": "20261130_identifying_the_game_at_work.txt",
+      "modified": "2026-11-30T23:11:31",
+      "plain_text_sha256": "18e22f55e00fe850ae971c55e43306f31ec7dd37841650658c552ba8dfa60b31",
+      "source": "https://daeus.blog/2026/11/30/identifying-the-game-at-work/",
+      "title": "Identifying the Game at Work"
     },
     "improving-your-odds-at-work": {
       "file": "20250705_improving_your_odds_at_work.txt",
