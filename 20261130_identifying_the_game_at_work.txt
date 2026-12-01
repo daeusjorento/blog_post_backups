@@ -1,0 +1,172 @@
+A personal playbook for navigating ambiguity in the corporate world.
+
+Introduction
+Life is not a game, but sometimes treating it as one has its advantages. I’ll define a game as a situation in which players pursue goals within a set of rules, shaped by incentives and feedback. In conventional games, you know you’re playing, and the goals and rules are usually explicit. At work, you often have to determine the objectives, learn the rules, uncover the incentives, and seek out feedback. The first step is to identify the game you’re playing.
+
+Imagine jumping into a game already in progress. People are running around, and someone picks up the ball and throws it. Thinking it’s football, you do the same, only to get penalized. It turns out you’re playing soccer, and the other player was the goalie. Suddenly, the chaos starts to make sense.
+
+The corporate world is like a living, breathing board game. Most play for money, some for recognition or purpose. Different goals call for different strategies, and a career is made up of many smaller games.
+
+One of the most common mistakes I’ve seen is confusing a sprint with a marathon. You might spend days scoping a project when someone needs an answer by tomorrow. Conversely, you might rush to deliver a solution to a problem that requires months of careful work. In both cases, the problem isn’t a lack of effort but a misunderstanding of the game.
+
+It’s a subtle shift from asking “What do I need to do?” to asking “What game is the team playing?” Once I understand the goals, rules, and incentives, I can draw on my experience and judgment to decide how I want to play the game, or whether I want to play it at all.
+
+Game Updates
+Another common mistake is continuing to play the game that got you where you are, expecting it to get you where you want to go. In a technical interview, you earn the interviewer’s trust and respect by getting the right answer and communicating your reasoning. Once you’re hired, the game changes. It goes from a controlled test to a maze. The challenge is no longer just finding the right answers, but figuring out which paths are worth pursuing.
+
+In school, the goal is to graduate, and success is largely measured by grades. Doing well on key exams and projects is the priority, and much of the other coursework supports that goal. Spending too much time on extracurriculars can come at the expense of core courses. The longer-term danger is that we become accustomed to optimizing for measures of success rather than success itself.
+
+In an internship, the game is to demonstrate the ability to produce quality work within a fixed period of time. The objectives are usually well-defined, and success comes from executing well.
+
+As a full-time employee, the time horizon expands. I need to plant seeds early, build trust with stakeholders, and accumulate domain knowledge that will make me more effective over time.
+
+With seniority, the objectives themselves become less defined. Success increasingly depends on identifying which problems to solve, which opportunities to pursue, and what to let go.
+
+Without clear objectives, it’s easy to fall back on familiar games. You might try to impress your manager by working longer hours, leaving yourself depleted when a real crisis emerges. Or you might try to impress your peers with technically sophisticated work, leading to overengineering. In both cases, the pursuit of recognition can come at the expense of the value you’re supposed to create.
+
+When the objectives aren’t clear, I like to ask my stakeholders what success looks like. Sometimes the most valuable outcome of these conversations is discovering that we’re playing different games. As the game changes, so must the strategy. But understanding my own game also requires understanding the broader games around me.
+
+Broader Games
+If we are victorious in one more battle with the Romans, we shall be utterly ruined.
+– Plutarch (Life of Pyrrhus)
+
+It’s unbelievably easy in large organizations to lose sight of the broader goal. Exceeding the wrong target can be worse than missing the right one. A simple example in sports is refusing to pass the ball. The goal is to win as a team, not to be the one who scores.
+
+To understand my own game, I need to understand the broader games it serves. I think of these at three levels: industry, company, and organization. Understanding these games helps me decide where my efforts are most valuable, even when I have little influence over them. I can’t control the weather, but I can bring an umbrella if I know it’s going to rain.
+
+Industry Games
+In professional sports, the goal of the athlete is to win, but the product of the industry is entertainment. People would still compete without an audience, but it’s the millions of people watching that make professional sports a lucrative industry. Understanding this distinction opens up different ways to create value, such as improving the spectator experience rather than athletic performance.
+
+In tech, the goal is to develop and apply new technologies. In finance, it’s to allocate investment capital and manage risk. In education, it’s to extend human knowledge and make students employable. People may disagree with how I’ve defined these objectives, which is partly the point: the broader game isn’t always obvious. While the overarching goal of corporate capitalism is to generate profit for shareholders, understanding how each industry creates value helps us recognize opportunities beyond our immediate roles.
+
+Company Games
+Each company has its own way of serving the industry’s goals, which evolves over time. Ultimately, the game is to generate profit (revenue minus expenses), and doing so sustainably requires creating value. Even a company with a monopoly on internet service is still bounded by what people can pay and what regulators will tolerate. Market power changes the rules, not the underlying game, unless customers truly can’t walk away.
+
+Three core company games are growth, efficiency, and risk management.
+
+Growth
+Having a good product is not enough. It needs distribution, and what constitutes a good product varies by customer and situation. Why would customers choose this product over the alternatives?
+
+Growth can come from acquiring more customers, increasing engagement, improving retention, or increasing revenue per customer. Across products, markets, segments, and stages of the customer journey, the game is to identify where momentum slows, understand why, and address the bottleneck.
+
+Efficiency
+Growth alone is not enough if the company is burning through all its cash to achieve it. The game of efficiency is to achieve the same or better outcomes with fewer resources.
+
+Growth and efficiency often overlap. A better product, strong brand reputation, and good distribution can make it easier and cheaper to acquire customers.
+
+Risk Management
+Then there’s the game of risk: managing fraud, security breaches, or overleveraging. I think of it like pausing a soccer game during a lightning storm. The immediate goal is no longer to score but to protect the players and ensure the game can continue.
+
+Risk management isn’t just about protecting the value already created. It’s also about understanding which risks are worth taking, like signing a talented but unpredictable new player.
+
+Prioritizing Company Games
+The relative importance of these games changes over time. An early-stage company might prioritize growth, while a mature company might prioritize profitability and reliability. Underlying these decisions is the problem of capital allocation: where can the company get the greatest return on its limited resources?
+
+Across products and industries, many of the rules are the same. Delight customers, earn their trust, retain them, and protect their information. A good product is defined by how it lands with customers. When customers use a product differently than expected, that is valuable feedback for updating the strategy. A better product can advance all three core games simultaneously, but building one often involves tradeoffs and navigating organizational games.
+
+Organization Games
+Within a company, the formal objectives don’t always align with the actual incentives. People adapt to the rules of their environment, whether explicitly stated or implicitly learned. I explored this in more depth in my Game Theory Patterns at Work blog post.
+
+One of my favorite examples is hot potato. Imagine a fragile legacy system that needs significant work. Nobody wants to invest the time to fix it, but nobody wants it to break on their watch either. So ownership gets passed around. The game isn’t to improve the system, but to avoid being responsible when it fails.
+
+The opposite is cookie licking. Someone claims ownership of a desirable project without actually working on it. The game isn’t to complete the project, but to prevent others from taking it.
+
+These games are often bad for the company but understandable given the incentives. Fixing a hot potato might be a good path to promotion if the work is recognized, but a career risk if failure is punished more than success is rewarded. Leaders who recognize these games can make it safer for others to solve the underlying problems. No one likes getting handed a live grenade and told it’s just a rock.
+
+Whether it’s hot potato, territory wars, or popularity contests, my point isn’t to encourage or discourage participation. Sometimes participation is unavoidable, especially if leaving isn’t immediately an option. Recognizing these games allows me to make a more conscious choice about how to navigate them. I don’t need to participate in every battle, but I do need to understand the motivations of those fighting so I don’t become a casualty.
+
+Reading the Field
+In soccer, it’s easy to get caught up watching the ball and following it around. But the ball moves faster than any player. If everyone is focused on the ball, they might miss an opposing player standing wide open near their goal. Playing well requires reading the entire field, not just following the ball.
+
+At work, following the ball often means responding to incoming requests, prioritizing them by urgency or the seniority of the requester. This isn’t necessarily a bad strategy, but urgency doesn’t always correlate with importance, and even senior leaders may have less context about a problem than the people working on it. Unfortunately, putting out fires is often more visible and rewarding than preventing them.
+
+Reading the field involves understanding both the landscape and the players. In soccer, I might favor aerial passes if the sun is in my opponents’ eyes or our team is taller. Both the conditions of the field and the characteristics of the players should inform our strategy. Playing my role well sometimes means doing less of what I’m good at and more of what the team needs.
+
+Understanding the Landscape
+Much of the landscape is shaped by past decisions. I like to understand a company’s origin story: why it was founded, what gave it a competitive advantage, and how it evolved. What is a natural progression for one company might be a complete reversal of strategy for another. Understanding this history helps explain why seemingly obvious solutions haven’t been implemented. Technical debt, customer commitments, and organizational structures can limit today’s options.
+
+There are also more explicit constraints, such as regulatory requirements, contractual obligations, and available resources. A bank cannot develop products with the same freedom as a social media company. Understanding these boundaries early can save time exploring solutions that were never viable.
+
+Beyond these constraints, personalities and unwritten rules shape how work gets done. Some cultures prioritize honesty, others cohesion, speed, or compliance. In one environment, directly challenging a decision might earn respect; in another, building consensus beforehand might be more effective. Understanding the game doesn’t require agreeing with it, but it helps you navigate it. Even within the same environment, timing can make all the difference.
+
+Reading Organizational Momentum
+While understanding the landscape is about where we stand, organizational momentum is about where we’re headed. I’ve found there is often a pendulum swing between growth and reliability. You grow to reach new ground, then solidify that new base. A valuable cost-savings project could face headwinds when the organization is focused on growth. It can help to keep project ideas in the chamber until the timing is right.
+
+There’s a big difference between someone influential saying “That’s a cool idea” and “We should stop working on other things to focus on this.” The right idea for six months from now can be the wrong idea for this week. Consider a risky platform migration just before a major marketing event.
+
+Ideally, organizational momentum reflects an understanding of market momentum. One way to evaluate leaders is by how often they anticipate market shifts rather than play catch-up. Good leaders also adapt when yesterday’s priorities are no longer relevant.
+
+I pay attention to company news, all-hands discussions, board decks, which teams are hiring, and which projects get funded. I also look at who’s working on what. Working alongside more senior colleagues provides opportunities to learn, while identifying important problems that nobody owns provides opportunities to lead.
+
+The downside of organizational momentum is that it can reinforce itself. Once leadership makes a bet and allocates resources, it can become difficult to reverse course, even if the original bet was wrong. No one knows the future. Even leaders need to navigate ambiguity.
+
+Navigating Ambiguity
+Understanding the games around me helps focus my efforts, but there are still decisions to be made.
+
+In high school and college, I had to choose which courses to take. I had to weigh degree requirements, scheduling conflicts, the quality of the professor, and how early I’d have to wake up. Sometimes I took a course I wasn’t particularly interested in because of what it unlocked the following semester.
+
+I didn’t make all the right calls. In high school, taking cooking and gymnastics instead of music freshman year meant I couldn’t finish in the top ten, even with straight A-pluses, because of honors weighting. In college, advanced microeconomics was one of my least favorite courses, but it taught me that I didn’t want to pursue an economics PhD. I’d take it again in a heartbeat. I wasn’t trying to perfectly optimize my education for the future; I was also trying to figure myself out. Every decision had consequences, including the decision not to make one.
+
+In our careers, instead of courses, we have roles and projects. Roles unlock projects, which rarely come with clear descriptions. In school, I was primarily investing in myself. At work, I’m paid for the value I create. Yet each organization can also be a school, and perhaps its most valuable lesson is how to make better decisions, or at least improve my odds of success. That starts with choosing a clear objective.
+
+Choosing the Objective
+When comparing projects, I first imagine what success would look like. What if I had a magic wand and achieved the goals of each project? Then I consider what it would cost to get there and how likely I am to succeed. I’m looking for the greatest expected positive impact relative to the investment.
+
+At work, I care most about two groups of people: customers (the audience) and the people I work with (my team). If I serve them well, most other things tend to fall into place. My goal is to deliver meaningful improvements. Good ideas are an input, not an outcome.
+
+Making Tradeoffs
+Executing a strategy involves hundreds of little decisions. Just as in school, there are some projects I’m okay with simply passing and others where I want to get an A. To truly say yes to something, I often have to say no to other things.
+
+I think of this as offense and defense: pursuing my primary objective while protecting my time and energy. When two options seem similarly good, the choice is harder, but ironically, it matters less. Avoiding doomed projects and time sinks can be more valuable than finding the optimal option.
+
+Tradeoffs aren’t just about what to work on, but when. The most important thing isn’t always the first thing to work on. I’m not going to spend an hour on a long-term project right before an important meeting I haven’t prepared for. I need to consider deadlines, dependencies, and what each project unlocks. If the blocker to doing valuable work is trust, then I need to build trust first. When getting established at a company, I focus on building a good track record so I’m pulled into important projects later.
+
+Exercising Judgment
+Winning the game doesn’t always feel like winning. Similarly, doing valuable work doesn’t always feel productive. I’ve seen smart junior employees spin their wheels trying to prove themselves through technical work that isn’t in their team’s best interest. Even with abundant AI resources, our time and attention are finite. The side quests should still support the main quest. Knowing which ones to pursue comes from experience and judgment. But not all experience needs to be firsthand. If you want to get better at any game, find a coach.
+
+Looking back on my early career, some of my most valuable lessons came from projects that went nowhere. My time is limited, and how I spend it is often a bet. Other people will influence my career, but I’m the only one who owns my story. Sometimes the mistake is leaving before I’ve given myself a chance to improve things; other times, it’s staying and hoping things will improve on their own. I want to make sure I’m playing a game worth playing, even if I lose.
+
+Games Worth Playing
+Winning just means the win conditions were met. That’s it. It doesn’t validate my behavior, my identity, or my purpose. It doesn’t even mean I made good choices. Sometimes we won despite me, and sometimes it was pure luck. It’s hard to disentangle these things, but with enough repetition and humility, I believe I can become proficient at almost any game. What matters to me is not just what I achieve, but how I get there, and whether the game is worth playing even on the worst days.
+
+There’s a saying in winemaking that I often think about: you only get thirty harvests. Mastery comes from making the most of each one.
+
+Winning vs. Mastery
+Mastery is in the reaching, not the arriving.
+– Sarah Lewis (Embrace the near win)
+
+What I loved about competitive swimming was how much there was to analyze in something so seemingly simple: swimming back and forth in a controlled environment. I could lose a race and set a personal record, or have an excellent start and mess up my turn. The best swimmers had bad days, and the slowest swimmers had great ones. No matter how many times I raced, there was always an element of surprise.
+
+By my senior year of high school, I was team captain and had broken a school record that still stands 17 years later (21.85 seconds in the 50-yard freestyle). But when I went to college, everyone seemed to have been a team captain or broken school records. And we were only Division III. No matter how good I became in one arena, there was always a bigger one.
+
+How could I spend seven years training, specializing in the 50-yard freestyle, and watch César Cielo swim it more than three full seconds faster than me? Where did that time come from? I relentlessly practiced my turns, but I could also improve my starts, push-offs, strength, body positioning, and rotation speed. Each race provided another feedback loop.
+
+It [a dojo] is an arena of confined conflict where we confront an opponent who is not an opponent but rather a partner engaged in helping us understand ourselves more fully.
+– Joe Hyams (Zen in the Martial Arts)
+
+In product development, I look for similar feedback loops. Where did the customer’s flow break? How do I capture those moments and understand their prevalence so I can prioritize what to improve? A product is experienced differently by every customer, and there is always something to learn. Through conscious effort, feedback, and continuous improvement (Kaizen), I can improve both the product and my craft. Work becomes a dojo. The game itself makes the players better.
+
+Infinite Games
+I think of racing against the clock as an infinite game. Zero can never be reached, and there’s always another bottleneck to address. The same applies to quality. No song or meal can be crowned the best forever.
+
+A good business game is one where there is always room to improve. For Ramp, the game is saving time and money. There is no definitive finish line, and there is always more value to create.
+
+Not all games offer this kind of upside. Some are zero-sum or even negative-sum, like gambling at a casino. Establishing a monopoly or reaching the top of the corporate ladder can be powerful, but neither necessarily reflects mastery. I want to play games with disproportionate upside and endless ways to improve, where dominance can still be challenged. A soccer game where one team has a moat around its goal wouldn’t be interesting for very long.
+
+This applies to individuals too. There is a difference between job security derived from institutional leverage and positional power and career security derived from transferable skills. One is about controlling the environment; the other is about developing the capacity to navigate it.
+
+The Love of the Game
+Getting better at the game is one thing, but what makes me want to keep playing? While mastery and autonomy are important for job satisfaction, purpose is what truly drives me. Sure, I want my team to win, but I also want to eliminate unnecessarily painful customer experiences. I hate being on the other end. I hate when I can tell that nobody at a large corporation has empathy for my situation.
+
+Growing up, I had a strong bias against the private sector. I believed that if the underlying motivation was profit and shareholder value, then the private sector was fundamentally driven by greed. I thought teachers, doctors, and government workers were more admirable because their purpose was to serve others. Over time, I’ve come to care less about what work someone does and more about how they do it. There are harmful and helpful people in every profession. Most are just trying their best within the rules they are given and their view of the world.
+
+I love getting meaningful work done, even if progress is slow, so long as I’m heading in the right direction. I’m part of a team, and I want to play my role well for its own sake. Leaders, like coaches, generally don’t want to burn out their players; they just want to win. Often they just need the work done or reassurance that someone is on it. But reasonable requests can add up to an unreasonable workload, so I have to be conscious of my own longevity. Not all expenditure is depletion, though. Some expenditure creates vitality.
+
+Good games reward participation itself. Challenging work can leave us exhausted yet make us feel more alive.
+
+Most of us live in a world where we have to work, and sometimes it feels like work wants to take everything: all my time and energy. But engagement is not zero-sum. Not all hours are experienced equally, and I only have so many of them. I’ve often found purpose along the way, through the effort itself. Focusing on improving how I play the game, rather than simply winning it, is what most sustainably drives me forward.
+
+Wrap Up
+Managing overwhelm at work is part of the job. When I feel lost, I try to identify the game I’m playing. What are my objectives? What are others trying to accomplish? What forces are shaping the game, and how is it changing? Understanding these things helps me invest my time and energy more deliberately. Even without changing what I do, understanding the game can make work more meaningful and more fun. I don’t just want to become good at playing games; I want to become good at choosing which games to play.
+
+Thanks Morgan Engel for the review!
