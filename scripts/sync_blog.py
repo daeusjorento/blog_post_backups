@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synchronize readable text backups with published posts on daeus.blog."""
+"""Synchronize readable text backups with published posts on both blogs."""
 
 from __future__ import annotations
 
@@ -15,14 +15,16 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 
-SITE = "daeus.blog"
-API_URL = f"https://public-api.wordpress.com/wp/v2/sites/{SITE}/posts"
 ROOT = Path(__file__).resolve().parents[1]
-MANIFEST_PATH = ROOT / ".blog-backup-manifest.json"
-EXCLUDED_SLUGS = {"my-favorite-memes-of-the-year-since-2020"}
-SPECIAL_FILENAMES = {
-    "my-college-personal-essay-2008": "20080101_my_personal_essay_2008.txt",
-}
+BLOGS = (
+    (
+        "daeus.blog",
+        ROOT,
+        {"my-favorite-memes-of-the-year-since-2020"},
+        {"my-college-personal-essay-2008": "20080101_my_personal_essay_2008.txt"},
+    ),
+    ("midnightnoodle.blog", ROOT / "midnightnoodle.blog", set(), {}),
+)
 BLOCK_TAGS = {
     "address",
     "article",
@@ -141,20 +143,22 @@ def render_text(rendered_html: str) -> str:
     return renderer.text()
 
 
-def fetch_posts() -> list[dict]:
+def fetch_posts(site: str) -> list[dict]:
+    api_url = f"https://public-api.wordpress.com/wp/v2/sites/{site}/posts"
     fields = "id,date,modified,slug,link,title,content"
     posts: list[dict] = []
     page = 1
     while True:
         query = urllib.parse.urlencode({"per_page": 100, "page": page, "_fields": fields})
         request = urllib.request.Request(
-            f"{API_URL}?{query}",
+            f"{api_url}?{query}",
             headers={"User-Agent": "daeus-blog-backup/1.0"},
         )
         with urllib.request.urlopen(request, timeout=30) as response:
             batch = json.load(response)
+            total_pages = response.headers.get("X-WP-TotalPages")
         posts.extend(batch)
-        if len(batch) < 100:
+        if len(batch) < 100 or (total_pages is not None and page >= int(total_pages)):
             return posts
         page += 1
 
@@ -170,47 +174,68 @@ def canonical_filename(post: dict) -> str:
     return f"{date}_{slug}.txt"
 
 
-def choose_existing_filename(post: dict, manifest: dict, available: set[Path]) -> str:
+def choose_existing_filename(
+    post: dict, manifest: dict, available: set[Path], directory: Path,
+    special_filenames: dict[str, str],
+) -> str:
     previous = manifest.get("posts", {}).get(post["slug"], {}).get("file")
-    if previous and (ROOT / previous).exists():
-        available.discard(ROOT / previous)
+    if previous:
+        available.discard(directory / previous)
         return previous
 
-    special = SPECIAL_FILENAMES.get(post["slug"])
-    if special and (ROOT / special).exists():
-        available.discard(ROOT / special)
+    special = special_filenames.get(post["slug"])
+    if special and directory / special in available:
+        available.discard(directory / special)
         return special
+
+    canonical = canonical_filename(post)
+    if directory / canonical in available:
+        available.discard(directory / canonical)
+        return canonical
 
     prefix = post["date"][:10].replace("-", "") + "_"
     candidates = [path for path in available if path.name.startswith(prefix)]
     if candidates:
         post_words = words(post["slug"] + " " + post["title"]["rendered"])
-        selected = max(candidates, key=lambda path: len(post_words & words(path.stem)))
-        available.discard(selected)
-        return selected.name
-    return canonical_filename(post)
+        selected = max(candidates, key=lambda path: (len(post_words & words(path.stem)), path.name))
+        if post_words & words(selected.stem):
+            available.discard(selected)
+            return selected.name
+    return canonical
 
 
-def load_manifest() -> dict:
-    if not MANIFEST_PATH.exists():
-        return {"site": f"https://{SITE}/", "excluded_slugs": sorted(EXCLUDED_SLUGS), "posts": {}}
-    return json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
+def load_manifest(manifest_path: Path, site: str, excluded_slugs: set[str]) -> dict:
+    if not manifest_path.exists():
+        return {"site": f"https://{site}/", "excluded_slugs": sorted(excluded_slugs), "posts": {}}
+    return json.loads(manifest_path.read_text(encoding="utf-8"))
 
 
 def sha256(value: str) -> str:
     return hashlib.sha256(value.encode("utf-8")).hexdigest()
 
 
-def synchronize(check: bool) -> int:
-    posts = [post for post in fetch_posts() if post["slug"] not in EXCLUDED_SLUGS]
-    old_manifest = load_manifest()
-    available = set(ROOT.glob("*.txt"))
+def synchronize(
+    check: bool, site: str, directory: Path, excluded_slugs: set[str],
+    special_filenames: dict[str, str],
+) -> int:
+    print(f"Synchronizing {site}")
+    posts = [post for post in fetch_posts(site) if post["slug"] not in excluded_slugs]
+    manifest_path = directory / ".blog-backup-manifest.json"
+    old_manifest = load_manifest(manifest_path, site, excluded_slugs)
+    # Reserve existing mappings so a new post cannot steal another post's file.
+    reserved = {directory / entry["file"] for entry in old_manifest.get("posts", {}).values()}
+    available = set(directory.glob("*.txt")) - reserved
     changes: list[tuple[str, Path, str]] = []
     manifest_posts: dict[str, dict] = {}
+    claimed: set[Path] = set()
 
     for post in sorted(posts, key=lambda item: (item["date"], item["slug"])):
-        filename = choose_existing_filename(post, old_manifest, available)
-        path = ROOT / filename
+        filename = choose_existing_filename(post, old_manifest, available, directory, special_filenames)
+        path = directory / filename
+        previous = old_manifest.get("posts", {}).get(post["slug"], {}).get("file")
+        if path in claimed or (path in reserved and filename != previous):
+            raise RuntimeError(f"Backup filename collision for {site}: {filename}")
+        claimed.add(path)
         content = render_text(post["content"]["rendered"])
         existing = path.read_text(encoding="utf-8") if path.exists() else None
         if existing != content:
@@ -224,18 +249,19 @@ def synchronize(check: bool) -> int:
         }
 
     new_manifest = {
-        "site": f"https://{SITE}/",
-        "excluded_slugs": sorted(EXCLUDED_SLUGS),
+        "site": f"https://{site}/",
+        "excluded_slugs": sorted(excluded_slugs),
         "posts": manifest_posts,
     }
     manifest_content = json.dumps(new_manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
-    old_manifest_content = MANIFEST_PATH.read_text(encoding="utf-8") if MANIFEST_PATH.exists() else None
+    old_manifest_content = manifest_path.read_text(encoding="utf-8") if manifest_path.exists() else None
     if old_manifest_content != manifest_content:
-        changes.append(("UPDATED" if MANIFEST_PATH.exists() else "CREATED", MANIFEST_PATH, manifest_content))
+        changes.append(("UPDATED" if manifest_path.exists() else "CREATED", manifest_path, manifest_content))
 
     for action, path, content in changes:
         print(f"{action}: {path.relative_to(ROOT)}")
         if not check:
+            path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(content, encoding="utf-8")
 
     if check and changes:
@@ -245,10 +271,10 @@ def synchronize(check: bool) -> int:
     if not check:
         for post in posts:
             entry = new_manifest["posts"][post["slug"]]
-            actual = (ROOT / entry["file"]).read_text(encoding="utf-8")
+            actual = (directory / entry["file"]).read_text(encoding="utf-8")
             if sha256(actual) != entry["plain_text_sha256"]:
                 raise RuntimeError(f"Verification failed for {entry['file']}")
-    print(f"Verified {len(posts)} posts; excluded {len(EXCLUDED_SLUGS)} post(s).")
+    print(f"Verified {len(posts)} posts on {site}; excluded {len(excluded_slugs)} post(s).")
     return 0
 
 
@@ -256,7 +282,8 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true", help="Report drift without changing files")
     args = parser.parse_args()
-    return synchronize(args.check)
+    # Check both blogs even if the first has drift.
+    return max(synchronize(args.check, *blog) for blog in BLOGS)
 
 
 if __name__ == "__main__":

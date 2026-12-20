@@ -26,8 +26,8 @@
     },
     "a-simple-overview-of-regression-analysis": {
       "file": "20250605_overview_regression_analysis.txt",
-      "modified": "2026-08-16T11:29:44",
-      "plain_text_sha256": "0fbe39eb0c86eaad9c558679cb6b9673117474af36efe5ad3ef3aa71139fc508",
+      "modified": "2026-12-20T15:12:03",
+      "plain_text_sha256": "73b87e74bd652de3620b5971b3c2f25438f70310c055cebf25dc024b9ebf50e8",
       "source": "https://daeus.blog/2025/06/05/a-simple-overview-of-regression-analysis/",
       "title": "An Overview of Regression Analysis"
     },
@@ -208,10 +208,17 @@
     },
     "my-top-5-books-of-the-year-2018-2023": {
       "file": "20251228_top_5_books_of_the_year.txt",
-      "modified": "2026-12-20T13:28:57",
-      "plain_text_sha256": "0544bc6a5547950d0eafc671e32de45adc79c51343b9c112378dac7dea5ec11c",
+      "modified": "2026-12-20T15:15:45",
+      "plain_text_sha256": "345a7f03484d7c08d970f9714c69b16a48fd72d346dda5698bd497bde6b54a70",
       "source": "https://daeus.blog/2025/12/28/my-top-5-books-of-the-year-2018-2023/",
       "title": "My Top 5 Books Of The Year (2018-2023)"
+    },
+    "my-top-5-books-of-the-year-2024-present": {
+      "file": "20261220_my_top_5_books_of_the_year_2024_present.txt",
+      "modified": "2026-12-20T15:01:01",
+      "plain_text_sha256": "d304e658ebc6bdb4c527c1a990d40010b43ba59f4aa914fc92eababaf0e88d68",
+      "source": "https://daeus.blog/2026/12/20/my-top-5-books-of-the-year-2024-present/",
+      "title": "My Top 5 Books Of The Year (2024-Present)"
     },
     "navigating-interesting-times": {
       "file": "20250217_navigating_interesting_times.txt",

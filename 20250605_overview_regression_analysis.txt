@@ -42,7 +42,7 @@ So, with two variables (one dependent Y, one independent X), we can calculate th
 
 1. R² is the square of the correlation between actual values (y) and predicted values (ŷ), also known as Pearson correlation coefficient.
 
-R² then gives us a percentage of how much the predictions improved by using the model we’re interested in instead of just the mean. – Josh Startmer (The StatQuest Illustrated Guide to Machine Learning)
+R² then gives us a percentage of how much the predictions improved by using the model we’re interested in instead of just the mean. – Josh Starmer (The StatQuest Illustrated Guide to Machine Learning)
 
 To calculate R², we normalize RSS between 0 and 1 by dividing it by the Total Sum of Squares (TSS), which measures the spread of the actual Y values around their mean:
 TSS = ∑(y – ȳ)²

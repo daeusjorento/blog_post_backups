@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.x"
-      - name: Refresh backups from daeus.blog
+      - name: Refresh backups from both blogs
         run: python scripts/sync_blog.py
       - name: Commit changes
         run: |
@@ -27,5 +27,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add --all
-          git commit -m "Sync blog backups from daeus.blog"
+          git commit -m "Sync published blog backups"
           git push
