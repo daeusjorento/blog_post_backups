@@ -1,0 +1,34 @@
+{
+  "excluded_slugs": [],
+  "posts": {
+    "dreams-of-a-ghost": {
+      "file": "20261023_dreams_of_a_ghost.txt",
+      "modified": "2026-10-28T10:21:57",
+      "plain_text_sha256": "6c83e159e996c8c282978c96d40bc79f2defe047010480f11b846e41fccfe378",
+      "source": "https://midnightnoodle.blog/2026/10/23/dreams-of-a-ghost/",
+      "title": "Dreams of a Ghost"
+    },
+    "having-enough": {
+      "file": "20261030_having_enough.txt",
+      "modified": "2026-10-31T11:35:18",
+      "plain_text_sha256": "5adea5c9f6a1ea8c572113997442760603e532ffd1e0a9a2767912121e1b18a5",
+      "source": "https://midnightnoodle.blog/2026/10/30/having-enough/",
+      "title": "Having Enough"
+    },
+    "insomnia": {
+      "file": "20261028_insomnia.txt",
+      "modified": "2026-10-28T10:46:42",
+      "plain_text_sha256": "562aa309be2cef13f51364e503fbf5d7ba2e3dd39b99bbcec609b1048ca9fb32",
+      "source": "https://midnightnoodle.blog/2026/10/28/insomnia/",
+      "title": "Insomnia"
+    },
+    "our-shared-waters": {
+      "file": "20261023_our_shared_waters.txt",
+      "modified": "2026-10-28T10:23:37",
+      "plain_text_sha256": "45e808c82d33264422a5206a96a813bfcbdaf45a32e028ed893cb082639c85bb",
+      "source": "https://midnightnoodle.blog/2026/10/23/our-shared-waters/",
+      "title": "Our Shared Waters"
+    }
+  },
+  "site": "https://midnightnoodle.blog/"
+}
